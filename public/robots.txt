@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trvlwell.com/sitemap.xml
